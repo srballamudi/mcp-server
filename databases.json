@@ -1,0 +1,15 @@
+[
+  {
+    "name": "users",
+    "entries": [
+      { "id": 1, "name": "Alice" },
+      { "id": 2, "name": "Bob" }
+    ]
+  },
+  {
+    "name": "orders",
+    "entries": [
+      { "id": 101, "product": "Laptop" }
+    ]
+  }
+]
