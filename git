@@ -1,0 +1,4 @@
+cd C:\Users\askmb\DataJpa
+git branch -M main
+git remote set-url origin https://github.com/srballamudi/DataJpa.git
+git push -u origin main
